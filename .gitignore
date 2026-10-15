@@ -1,0 +1,15 @@
+node_modules/
+build/
+.plasmo/
+offscreen/offscreen.js
+.DS_Store
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+credentials.json
+secrets.json
